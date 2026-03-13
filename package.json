@@ -1,0 +1,41 @@
+{
+  "name": "smart-seeder",
+  "version": "1.0.0",
+  "description": "A CLI tool for generating realistic test data for databases like PostgreSQL and MongoDB",
+  "main": "src/index.js",
+  "bin": {
+    "smart-seeder": "bin/seeder.js"
+  },
+  "preferGlobal": true,
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node bin/seeder.js",
+    "test": "node -e \"console.log('No tests specified. Add tests to test/ directory.')\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/smart-seeder.git"
+  },
+  "homepage": "https://github.com/yourusername/smart-seeder#readme",
+  "bugs": {
+    "url": "https://github.com/yourusername/smart-seeder/issues"
+  },
+  "keywords": ["cli", "database", "seeder", "test-data", "faker", "postgresql", "mysql", "mongodb"],
+  "author": "Nisarg Satasiya",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.0.0",
+    "@faker-js/faker": "^8.0.0",
+    "pg": "^8.11.0",
+    "mongodb": "^6.0.0",
+    "mysql2": "^3.6.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
